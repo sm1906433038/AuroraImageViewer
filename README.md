@@ -1,4 +1,4 @@
-# AuroraImageViewer · 晨曦图览
+# AuroraImageViewer · 晨曦看图
 
 轻量级图片查看器，基于 **Qt 6 + C++17** 构建。
 
@@ -20,35 +20,12 @@
 - Windows 10 / 11 (64-bit)
 - 如提示缺少 DLL，运行包内 `vc_redist.x64.exe` 或安装 [VC++ 运行时](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 
-## 编译
-
 ### 依赖
 
 - Visual Studio 2022（C++ 桌面开发工作负载）
 - Qt 6 (≥ 6.5，MSVC 2022 64-bit kit)
 - CMake ≥ 3.20
 - Ninja（VS 自带）
-
-### 构建步骤
-
-```powershell
-cd D:\AuroraImageViewer
-.\scripts\build.ps1
-```
-
-### 打包分发
-
-```powershell
-.\scripts\package.ps1 -Version 1.0.0
-```
-
-产物：`dist\ImageViewer-1.0.0-win64.zip`
-
-### 发布到 GitHub Releases
-
-```powershell
-.\scripts\publish-release.ps1 -Tag v1.0.0
-```
 
 ## 快捷键
 
